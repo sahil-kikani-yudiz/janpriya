@@ -4,7 +4,7 @@ import fifteenKg from '../assets/products/15ltr.png';
 import farming from '../assets/home/farming.png';
 import cleaning from '../assets/home/cleaning.png';
 import peeling from '../assets/home/pealing.png';
-import oilPressing from '../assets/home/oilPressing.png';
+import oilPressing from '../assets/home/oilpressing.png';
 import clothFiltering from '../assets/home/filtering.png';
 import packing from '../assets/home/package.png';
 import delivery from '../assets/home/delivery-man.png';
